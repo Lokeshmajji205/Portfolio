@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Majji Lokesh | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio and resume landing page for Majji Lokesh, Data Security Analyst and developer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <canvas id="scene-canvas" aria-hidden="true"></canvas>
+
+      <header class="site-header">
+        <nav class="navbar navbar-expand-lg">
+          <div class="container">
+            <a class="navbar-brand" href="#top">Majji Lokesh</a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#siteNav"
+              aria-controls="siteNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="siteNav">
+              <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#experience">Achievements</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero-section section-pad">
+          <div class="container">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-7">
+                <div class="eyebrow reveal">Data Security Analyst | Developer</div>
+                <h1 class="hero-title reveal">
+                  Building practical, secure, and human-centered digital experiences.
+                </h1>
+                <p class="hero-copy reveal">
+                  I am Majji Lokesh, a Computer Science and Information Technology student who enjoys solving
+                  problems, learning fast, and turning ideas into clean, useful products.
+                </p>
+                <div class="hero-actions reveal">
+                  <a class="btn btn-brand" href="assets/lokesh-resume.pdf" download="Majji-Lokesh-Resume.pdf">
+                    <i data-lucide="download"></i>
+                    Download Resume
+                  </a>
+                  <a class="btn btn-outline-brand" href="#projects">
+                    <i data-lucide="layers-3"></i>
+                    View Projects
+                  </a>
+                </div>
+                <div class="hero-highlights reveal">
+                  <div class="highlight-chip">
+                    <span class="chip-label">CGPA</span>
+                    <strong>7.00</strong>
+                  </div>
+                  <div class="highlight-chip">
+                    <span class="chip-label">Location</span>
+                    <strong>Vizianagaram</strong>
+                  </div>
+                  <div class="highlight-chip">
+                    <span class="chip-label">Languages</span>
+                    <strong>English | Telugu | Hindi</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <div class="portrait-stack reveal">
+                  <div class="portrait-orbit portrait-orbit-one"></div>
+                  <div class="portrait-orbit portrait-orbit-two"></div>
+                  <div class="portrait-card">
+                    <img
+                      src="assets/lokesh-profile.jpg"
+                      alt="Portrait of Majji Lokesh seated in a cafe"
+                      class="img-fluid portrait-image"
+                    />
+                  </div>
+                  <div class="portrait-meta">
+                    <span class="meta-tag">Open to internships</span>
+                    <p>
+                      Security-minded builder with a growing foundation in web development, cloud exposure, and
+                      hands-on project work.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="section-pad section-band">
+          <div class="container">
+            <div class="row g-4 align-items-start">
+              <div class="col-lg-4">
+                <div class="section-kicker reveal">About</div>
+                <h2 class="section-title reveal">A focused learner with a builder's mindset.</h2>
+              </div>
+              <div class="col-lg-8">
+                <p class="lead-copy reveal">
+                  Results-driven and self-motivated, I stay curious about emerging technologies and enjoy finding
+                  simple, efficient solutions to real problems. I adapt quickly to new tools, work well in
+                  collaborative environments, and care about delivering polished outcomes.
+                </p>
+                <div class="about-grid reveal">
+                  <article class="info-tile">
+                    <span class="tile-label">Role Focus</span>
+                    <h3>Security-aware development</h3>
+                    <p>
+                      Interested in secure systems, disciplined engineering habits, and dependable digital
+                      experiences.
+                    </p>
+                  </article>
+                  <article class="info-tile">
+                    <span class="tile-label">Strength</span>
+                    <h3>Fast adaptation</h3>
+                    <p>
+                      Comfortable learning new tools and frameworks while keeping code organized and understandable.
+                    </p>
+                  </article>
+                  <article class="info-tile">
+                    <span class="tile-label">Approach</span>
+                    <h3>Useful over flashy</h3>
+                    <p>
+                      I enjoy products that feel clean, intentional, and genuinely helpful for the people using
+                      them.
+                    </p>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" class="section-pad">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Skills</div>
+              <h2 class="section-title">A balanced toolkit across code, web, and problem solving.</h2>
+            </div>
+            <div class="row g-4 reveal">
+              <div class="col-md-6 col-xl-3">
+                <article class="skill-panel">
+                  <i data-lucide="code-2"></i>
+                  <h3>Programming</h3>
+                  <p>Java, C, C++</p>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <article class="skill-panel">
+                  <i data-lucide="monitor-smartphone"></i>
+                  <h3>Web Stack</h3>
+                  <p>HTML, CSS, Bootstrap, JavaScript, React, Node</p>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <article class="skill-panel">
+                  <i data-lucide="shield-check"></i>
+                  <h3>Strengths</h3>
+                  <p>Problem solving, structured learning, adaptable teamwork</p>
+                </article>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <article class="skill-panel">
+                  <i data-lucide="messages-square"></i>
+                  <h3>Soft Skills</h3>
+                  <p>Communication, consistency, collaboration, self-motivation</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="education" class="section-pad section-band">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Education</div>
+              <h2 class="section-title">Learning journey with steady academic progress.</h2>
+            </div>
+            <div class="education-list">
+              <article class="education-item reveal">
+                <div class="education-year">2023 - 2027</div>
+                <div class="education-body">
+                  <h3>Lendi Institute of Engineering and Technology</h3>
+                  <p>Computer Science and Information Technology</p>
+                  <span class="education-score">CGPA: 7.00</span>
+                </div>
+              </article>
+              <article class="education-item reveal">
+                <div class="education-year">2021 - 2023</div>
+                <div class="education-body">
+                  <h3>Narayana Junior College</h3>
+                  <p>MPC</p>
+                  <span class="education-score">GPA: 828 / 1000</span>
+                </div>
+              </article>
+              <article class="education-item reveal">
+                <div class="education-year">2020 - 2021</div>
+                <div class="education-body">
+                  <h3>ZPH School, Peda Bantu Palli</h3>
+                  <p>Secondary education</p>
+                  <span class="education-score">Marks: 459 / 600</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="experience" class="section-pad">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Achievements</div>
+              <h2 class="section-title">Virtual internships and career-ready learning tracks.</h2>
+            </div>
+            <div class="achievement-grid reveal">
+              <article class="achievement-tile">
+                <div class="tile-topline">AICTE | 2024 - 2025</div>
+                <h3>AWS Data Engineering Virtual Internship</h3>
+                <p>Exposure to cloud-aligned learning, data workflows, and practical engineering concepts.</p>
+              </article>
+              <article class="achievement-tile">
+                <div class="tile-topline">Google</div>
+                <h3>Android Developer Virtual Internship</h3>
+                <p>Hands-on learning focused on Android fundamentals and application development thinking.</p>
+              </article>
+              <article class="achievement-tile">
+                <div class="tile-topline">Employability Track</div>
+                <h3>Job Ready Virtual Internship</h3>
+                <p>Strengthened communication, readiness, and professional habits for real work environments.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="section-pad project-band">
+          <div class="container">
+            <div class="section-heading reveal">
+              <div class="section-kicker">Projects</div>
+              <h2 class="section-title">Projects rooted in real daily needs.</h2>
+            </div>
+            <div class="row g-4 align-items-stretch">
+              <div class="col-lg-6">
+                <article class="project-feature reveal">
+                  <div class="project-number">01</div>
+                  <h3>Plant Care Monitoring System</h3>
+                  <p>
+                    Designed and developed a system to track soil moisture levels and support watering alerts for
+                    healthier plant care.
+                  </p>
+                  <ul class="project-points">
+                    <li>Integrated sensors and microcontroller-based monitoring.</li>
+                    <li>Focused on real-time plant health tracking and efficient water use.</li>
+                    <li>Explored practical automation for everyday care tasks.</li>
+                  </ul>
+                </article>
+              </div>
+              <div class="col-lg-6">
+                <article class="project-feature reveal">
+                  <div class="project-number">02</div>
+                  <h3>Personal Money Saver</h3>
+                  <p>
+                    Built around better budgeting habits, with a focus on tracking spending and supporting clearer
+                    savings goals.
+                  </p>
+                  <ul class="project-points">
+                    <li>Encouraged structured expense tracking and reduced unnecessary spending.</li>
+                    <li>Supported short-term and long-term savings planning.</li>
+                    <li>Centered on simple, habit-forming financial awareness.</li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="section-pad">
+          <div class="container">
+            <div class="contact-shell reveal">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-7">
+                  <div class="section-kicker">Contact</div>
+                  <h2 class="section-title">Let's connect for internships, projects, and opportunities.</h2>
+                  <p class="lead-copy">
+                    I'm interested in learning-focused roles where I can contribute, grow, and keep building strong
+                    technical foundations.
+                  </p>
+                </div>
+                <div class="col-lg-5">
+                  <div class="contact-actions">
+                    <a class="contact-link" href="mailto:lokeshmajji204@gmail.com">
+                      <i data-lucide="mail"></i>
+                      <span>lokeshmajji204@gmail.com</span>
+                    </a>
+                    <a class="contact-link" href="tel:+916305038712">
+                      <i data-lucide="phone"></i>
+                      <span>+91 63050 38712</span>
+                    </a>
+                    <a class="contact-link" href="https://github.com/Lokeshmajji205" target="_blank" rel="noreferrer">
+                      <i data-lucide="github"></i>
+                      <span>GitHub</span>
+                    </a>
+                    <a
+                      class="contact-link"
+                      href="https://www.linkedin.com/in/majji-lokesh-ml/"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <i data-lucide="linkedin"></i>
+                      <span>LinkedIn</span>
+                    </a>
+                    <div class="contact-link static">
+                      <i data-lucide="map-pinned"></i>
+                      <span>Vizianagaram, 535101</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+              <p>Majji Lokesh | <span id="year"></span> | Built as a static portfolio and resume landing page.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
